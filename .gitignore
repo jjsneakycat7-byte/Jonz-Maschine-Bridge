@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.wav
+*.mxprj
+*.zip
+Patterns/*.mid
+!Patterns/Pocket-98.mid
+.env*
+*.toml
+*.bak*
